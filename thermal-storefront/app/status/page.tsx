@@ -1,0 +1,4 @@
+"use client";
+import {Activity,RefreshCw,CheckCircle2,Clock3,FlaskConical} from "lucide-react";
+import {products} from "@/lib/products";
+export default function StatusPage(){return <section className="page wrap"><div className="page-head"><div className="eyebrow">SYSTEM MONITOR</div><h1>Product <span>status.</span></h1><p className="muted">A transparent overview of product availability.</p></div><div className="status-summary"><Activity/><div><b>Thermal status board</b><span>Demo data · Connect a live status provider before launch</span></div><span className="status-dot operational">SYSTEM ONLINE</span></div><div className="status-list">{products.map(p=><div className="status-row" key={p.slug}><div><b>{p.name}</b><small>{p.game}</small></div><span className={`status-dot ${p.status.toLowerCase()}`}>{p.status}</span></div>)}</div><p className="fine-print">Statuses shown here are sample content for the starter project and are not live telemetry.</p></section>}

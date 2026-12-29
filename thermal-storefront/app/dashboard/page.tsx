@@ -1,0 +1,4 @@
+"use client";
+import Link from "next/link";
+import {UserRound,Package,LifeBuoy} from "lucide-react";
+export default function Dashboard(){return <section className="page wrap"><div className="page-head"><div className="eyebrow">ACCOUNT CENTER</div><h1>Your <span>dashboard.</span></h1><p className="muted">Your account overview, all in one place.</p></div><div className="dashboard-grid"><Link href="/orders" className="dashboard-tile"><Package/><b>My orders</b><span>Review your order history</span></Link><Link href="/tickets" className="dashboard-tile"><LifeBuoy/><b>Support tickets</b><span>Get help from the team</span></Link><Link href="/login" className="dashboard-tile"><UserRound/><b>Sign in</b><span>Authentication setup required</span></Link></div><p className="fine-print">Account data is not stored in this starter. Connect authentication and a database before launch.</p></section>}
